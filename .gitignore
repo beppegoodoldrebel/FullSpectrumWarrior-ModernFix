@@ -1,0 +1,12 @@
+# build output, game extractions (copyrighted game data: never commit), logs
+out/
+*.log
+__pycache__/
+*.pyc
+*.obj
+*.exp
+*.lib
+*.pdb
+# binaries are published as release assets, not in the repository
+dist/*.dll
+dist/*.exe
